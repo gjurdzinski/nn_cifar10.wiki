@@ -1,4 +1,4 @@
-I'w working on alternative project about RNNs but I've decided to do minimum required for regular project.
+I'w working on alternative project about RNNs but I've decided to do minimum required for regular project as a backup.
 
 Current best result is 75.08%.
 
