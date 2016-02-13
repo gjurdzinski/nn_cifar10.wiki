@@ -1,0 +1,3 @@
+Since some time I'm working on adding dropout. The idea is to "turn off" some connections between neurons during learning with some probability. It should prevent overfitting by preventing co-adapting too much.
+
+I've already implemented the layer and I'm testing it right now. I'm trying with placing dropout in few places in the net and setting various probabilities. So far the improvement isn't very big (I've reduced test error to ~22.5%) so I'm not uploading the code for now.
