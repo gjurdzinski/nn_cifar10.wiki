@@ -18,9 +18,10 @@ Architecture I'm using:
 * Affine layer (800 x 10)
 ```
 Learning parameters:
-    * Weight decay constant: 5e-3
-    * Learning rate: 1e-2 * K / max(K, i) where i is number of iteration
-    * K: 10000
-    * Momentum constant: 0.9
-
+```
+* Weight decay constant: 5e-3
+* Learning rate: 1e-2 * K / max(K, i) where i is number of iteration
+* K: 10000
+* Momentum constant: 0.9
+```
 Best result is reached on 54th epoch.
